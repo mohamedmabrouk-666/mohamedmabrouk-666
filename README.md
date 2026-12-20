@@ -62,6 +62,6 @@ Class of 2026
 
  **Email:** mohamedmabroukrashad666666@gmail.com
 
- **YouTube Tutorial:**
-[UCgWfVH0UTIW3pgelCksghkQ](https://youtube.com/@mabroukops?si=Dt_XJTQLpbjCzDFW)
+ **YouTube Channel:**
+www.youtube.com/@MabroukOps
 
