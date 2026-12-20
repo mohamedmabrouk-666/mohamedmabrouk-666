@@ -58,7 +58,7 @@ Hands-on project covering:
 Class of 2026
 
 ##  Let's connect
- https://www.linkedin.com/in/mohamed-mabrouk-443246275/
+ **linkedIn:** https://www.linkedin.com/in/mohamed-mabrouk-443246275/
 
  **Email:** mohamedmabroukrashad666666@gmail.com
 
